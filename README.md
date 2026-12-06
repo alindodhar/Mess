@@ -45,3 +45,8 @@ Get the latest Android version from the Releases section.
 *Simple tools. Better everyday management.*
 
 © Argho. All Rights Reserved.
+## License
+
+Copyright © 2026 Argho. All Rights Reserved.
+
+Unauthorized copying, modification, redistribution, or commercial use of this application is prohibited without prior permission from the developer.
